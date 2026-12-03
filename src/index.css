@@ -1,0 +1,521 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+
+  .font-mono-tag {
+    font-family: 'Space Mono', monospace;
+  }
+}
+
+/* Tactical hard shadows and 90s digital aesthetic */
+.tactile-shadow {
+  box-shadow: 2px 2px 0px #24201c;
+}
+
+.tactile-shadow-lg {
+  box-shadow: 3px 3px 0px #24201c;
+}
+
+.tactile-shadow-amber {
+  box-shadow: 3px 3px 0px #663b00;
+}
+
+.tactile-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #24201c;
+}
+
+/* Dark mode tactile shadows */
+.dark .tactile-shadow {
+  box-shadow: 2px 2px 0px #050b14;
+}
+
+.dark .tactile-shadow-lg {
+  box-shadow: 3px 3px 0px #050b14;
+}
+
+.dark .tactile-btn:active {
+  box-shadow: 0px 0px 0px #050b14;
+}
+
+/* Arena perspective grid */
+.arena-grid {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(78, 145, 182, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(78, 145, 182, 0.28) 1px, transparent 1px);
+}
+
+.dark .arena-grid {
+  background-image: 
+    linear-gradient(to right, rgba(0, 229, 255, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 229, 255, 0.28) 1px, transparent 1px);
+}
+
+.perspective-arena {
+  perspective: 700px;
+}
+
+.tilted-grid {
+  transform: rotateX(36deg);
+  transform-origin: center 70%;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #ded7c8;
+}
+::-webkit-scrollbar-thumb {
+  background: #a59c90;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5c554b;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0d1522;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #2a3a52;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #3b5070;
+}
+
+/* Digital Dark Mode Tactical Palette Overrides */
+.dark-digital {
+  --bg-app: #080e18;
+  --bg-card: #101b2b;
+  --bg-card-sub: #17263c;
+  --border-main: #27384e;
+  --border-muted: #1d2d42;
+  --text-primary: #e6edf8;
+  --text-muted: #94a3b8;
+  --accent-cyan: #00e5ff;
+}
+
+.dark .bg-\[\#ded7c8\],
+.dark .bg-\[\#ccb5a3\] {
+  background-color: #0b1320 !important;
+}
+
+.dark .border-\[\#ccb5a3\] {
+  border-color: #1e3047 !important;
+}
+
+.dark .bg-\[\#4e91b6\] {
+  background-color: #295f7c !important;
+}
+
+.dark .text-\[\#4e91b6\] {
+  color: #6db1d6 !important;
+}
+
+.dark .border-\[\#4e91b6\] {
+  border-color: #38bdf8 !important;
+}
+
+.dark .bg-\[\#83c778\] {
+  background-color: #215c1e !important;
+  color: #c0f2b8 !important;
+}
+
+.dark .text-\[\#83c778\] {
+  color: #83c778 !important;
+}
+
+.dark .border-\[\#83c778\] {
+  border-color: #4c8a42 !important;
+}
+
+.dark .bg-\[\#f5edde\] {
+  background-color: #111d2e !important;
+}
+
+.dark .bg-\[\#fcfaf6\] {
+  background-color: #101b2b !important;
+}
+
+.dark .bg-\[\#ede7db\] {
+  background-color: #17263c !important;
+}
+
+.dark .bg-\[\#f0ebd9\] {
+  background-color: #1c2e47 !important;
+}
+
+.dark .bg-\[\#eae3d5\] {
+  background-color: #0c1524 !important;
+}
+
+.dark .border-\[\#5c554b\] {
+  border-color: #2e435e !important;
+}
+
+.dark .border-\[\#cfc5b8\] {
+  border-color: #22344a !important;
+}
+
+.dark .border-\[\#ded7c8\] {
+  border-color: #1e3047 !important;
+}
+
+.dark .border-\[\#ede7db\] {
+  border-color: #18273a !important;
+}
+
+.dark .border-\[\#24201c\] {
+  border-color: #3b5273 !important;
+}
+
+.dark .text-\[\#24201c\] {
+  color: #f1f5f9 !important;
+}
+
+.dark .text-\[\#5c554b\] {
+  color: #94a3b8 !important;
+}
+
+.dark .text-\[\#8e8477\] {
+  color: #7b8fa7 !important;
+}
+
+.dark .text-\[\#655d53\] {
+  color: #a0aec0 !important;
+}
+
+.dark .bg-white {
+  background-color: #162438 !important;
+  color: #f1f5f9 !important;
+}
+
+.dark .bg-\[\#c6e7ff\] {
+  background-color: #0a3a5c !important;
+  color: #7dd3fc !important;
+}
+
+.dark .text-\[\#004c6b\] {
+  color: #38bdf8 !important;
+}
+
+.dark .text-\[\#00658d\] {
+  color: #38bdf8 !important;
+}
+
+.dark .bg-\[\#004c6b\] {
+  background-color: #075985 !important;
+}
+
+.dark .border-\[\#83cfff\] {
+  border-color: #0284c7 !important;
+}
+
+.dark .bg-\[\#ffdcbc\] {
+  background-color: #3d2208 !important;
+  color: #fdba74 !important;
+}
+
+.dark .border-\[\#ffb86b\] {
+  border-color: #9a4d04 !important;
+}
+
+.dark .text-\[\#683d00\] {
+  color: #fdba74 !important;
+}
+
+.dark .text-\[\#895100\] {
+  color: #fb923c !important;
+}
+
+.dark .bg-\[\#ffdad6\] {
+  background-color: #450a0a !important;
+  color: #fca5a5 !important;
+}
+
+.dark .text-\[\#ba1a1a\] {
+  color: #f87171 !important;
+}
+
+/* Dark mode dice face style - glowing cyber die */
+.dark .bg-gradient-to-br.from-white {
+  background-image: linear-gradient(to bottom right, #1a2a40, #142033, #0d1726) !important;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.7), inset 0 1px 1px rgba(0, 229, 255, 0.4) !important;
+  border-color: #00e5ff !important;
+}
+
+.dark .bg-gradient-to-br.from-white span.bg-\[\#24201c\] {
+  background-color: #00e5ff !important;
+  box-shadow: 0 0 6px rgba(0, 229, 255, 0.6);
+}
+
+.dark .bg-gradient-to-br.from-white span.bg-\[\#00658d\] {
+  background-color: #38bdf8 !important;
+  box-shadow: 0 0 6px rgba(56, 189, 248, 0.8);
+}
+
+.dark .bg-gradient-to-br.from-white span.bg-\[\#ba1a1a\] {
+  background-color: #ff4d4d !important;
+  box-shadow: 0 0 8px rgba(255, 77, 77, 0.9);
+}
+
+.dark input, .dark textarea, .dark select {
+  background-color: #101b2b !important;
+  color: #f1f5f9 !important;
+  border-color: #2e435e !important;
+}
+
+/* Dark mode roll summary badges */
+.dark .bg-\[\#d1fae5\] {
+  background-color: #064e3b !important;
+  color: #6ee7b7 !important;
+  border-color: #059669 !important;
+}
+
+.dark .bg-\[\#fee2e2\] {
+  background-color: #450a0a !important;
+  color: #fca5a5 !important;
+  border-color: #b91c1c !important;
+}
+
+.dark .bg-\[\#fef3c7\] {
+  background-color: #451a03 !important;
+  color: #fde68a !important;
+  border-color: #d97706 !important;
+}
+
+.dark .bg-\[\#e0f2fe\] {
+  background-color: #082f49 !important;
+  color: #7dd3fc !important;
+  border-color: #0284c7 !important;
+}
+
+.dark .bg-\[\#ffeedd\] {
+  background-color: #451a03 !important;
+  color: #fed7aa !important;
+  border-color: #f97316 !important;
+}
+
+.dark .bg-\[\#f4f0e6\] {
+  background-color: #111e2e !important;
+  color: #f1f5f9 !important;
+  border-color: #1e334d !important;
+}
+
+/* -------------------------------------------------------------
+   3D CSS DICE CUBE ENGINE
+   Provides authentic 6-faced 3D geometry and physical tumbling animations
+   ------------------------------------------------------------- */
+.dice-3d-scene {
+  --dice-size: 56px;
+  --dice-half: 28px;
+  width: var(--dice-size);
+  height: var(--dice-size);
+  perspective: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .dice-3d-scene {
+    --dice-size: 64px;
+    --dice-half: 32px;
+  }
+}
+
+.dice-3d-cube {
+  position: relative;
+  width: var(--dice-size);
+  height: var(--dice-size);
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.18, 0.89, 0.32, 1.15);
+}
+
+.dice-face-3d {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  border: 2px solid #5c554b;
+  background: linear-gradient(135deg, #ffffff 0%, #fdfbf7 55%, #ede6d8 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backface-visibility: hidden;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1), inset 0 1px 2px rgba(255, 255, 255, 0.95);
+  user-select: none;
+}
+
+.dark .dice-face-3d {
+  border-color: #3b5070;
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 65%, #020617 100%);
+  box-shadow: inset 0 0 8px rgba(0, 229, 255, 0.18), inset 0 1px 2px rgba(255, 255, 255, 0.12);
+}
+
+/* 6 Faces Geometry */
+.dice-face-1 { transform: rotateY(0deg) translateZ(var(--dice-half)); }
+.dice-face-6 { transform: rotateY(180deg) translateZ(var(--dice-half)); }
+.dice-face-3 { transform: rotateY(90deg) translateZ(var(--dice-half)); }
+.dice-face-4 { transform: rotateY(-90deg) translateZ(var(--dice-half)); }
+.dice-face-2 { transform: rotateX(90deg) translateZ(var(--dice-half)); }
+.dice-face-5 { transform: rotateX(-90deg) translateZ(var(--dice-half)); }
+
+/* Landed Orientations (Inverse of Face Rotation) */
+.dice-landed-1 { transform: rotateX(0deg) rotateY(0deg); }
+.dice-landed-2 { transform: rotateX(-90deg) rotateY(0deg); }
+.dice-landed-3 { transform: rotateY(-90deg) rotateX(0deg); }
+.dice-landed-4 { transform: rotateY(90deg) rotateX(0deg); }
+.dice-landed-5 { transform: rotateX(90deg) rotateY(0deg); }
+.dice-landed-6 { transform: rotateY(180deg) rotateX(0deg); }
+
+/* 3D Tumble Rotations during isRolling */
+@keyframes diceTumbleA {
+  0% {
+    transform: translateY(0px) rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1);
+  }
+  20% {
+    transform: translateY(-40px) rotateX(360deg) rotateY(-270deg) rotateZ(45deg) scale(1.15);
+  }
+  45% {
+    transform: translateY(-18px) rotateX(720deg) rotateY(-540deg) rotateZ(180deg) scale(1.08);
+  }
+  70% {
+    transform: translateY(6px) rotateX(1080deg) rotateY(-810deg) rotateZ(270deg) scale(0.96);
+  }
+  85% {
+    transform: translateY(-12px) rotateX(1260deg) rotateY(-990deg) rotateZ(315deg) scale(1.04);
+  }
+  100% {
+    transform: translateY(0px) rotateX(1440deg) rotateY(-1080deg) rotateZ(360deg) scale(1);
+  }
+}
+
+@keyframes diceTumbleB {
+  0% {
+    transform: translateY(0px) rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1);
+  }
+  25% {
+    transform: translateY(-48px) rotateX(-450deg) rotateY(360deg) rotateZ(-60deg) scale(1.18);
+  }
+  50% {
+    transform: translateY(-12px) rotateX(-810deg) rotateY(720deg) rotateZ(-180deg) scale(1.06);
+  }
+  75% {
+    transform: translateY(8px) rotateX(-1170deg) rotateY(990deg) rotateZ(-270deg) scale(0.95);
+  }
+  100% {
+    transform: translateY(0px) rotateX(-1440deg) rotateY(1080deg) rotateZ(-360deg) scale(1);
+  }
+}
+
+@keyframes diceTumbleC {
+  0% {
+    transform: translateY(0px) rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1);
+  }
+  20% {
+    transform: translateY(-36px) rotateX(300deg) rotateY(420deg) rotateZ(90deg) scale(1.12);
+  }
+  55% {
+    transform: translateY(-22px) rotateX(660deg) rotateY(780deg) rotateZ(210deg) scale(1.07);
+  }
+  80% {
+    transform: translateY(5px) rotateX(1020deg) rotateY(1020deg) rotateZ(300deg) scale(0.97);
+  }
+  100% {
+    transform: translateY(0px) rotateX(1440deg) rotateY(1440deg) rotateZ(360deg) scale(1);
+  }
+}
+
+@keyframes diceShadow3D {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.35;
+  }
+  25% {
+    transform: scale(0.6);
+    opacity: 0.15;
+  }
+  50% {
+    transform: scale(0.85);
+    opacity: 0.28;
+  }
+  75% {
+    transform: scale(1.2);
+    opacity: 0.45;
+  }
+}
+
+.dice-rolling-var-0 {
+  animation: diceTumbleA 0.72s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.dice-rolling-var-1 {
+  animation: diceTumbleB 0.76s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.dice-rolling-var-2 {
+  animation: diceTumbleC 0.70s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.dice-shadow-animated {
+  animation: diceShadow3D 0.72s ease-in-out infinite;
+}
+
+/* Critical HP (< 20%) Red Pulse for Tamers */
+@keyframes criticalPulseRed {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7), 0 0 12px rgba(239, 68, 68, 0.45);
+    border-color: #ef4444;
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(239, 68, 68, 0), 0 0 22px rgba(239, 68, 68, 0.8);
+    border-color: #dc2626;
+  }
+}
+
+.animate-critical-pulse {
+  animation: criticalPulseRed 1.25s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Mobile 1080x1920 (9:16) viewport alignment and responsiveness */
+@layer utilities {
+  .safe-bottom-padding {
+    padding-bottom: max(5rem, calc(env(safe-area-inset-bottom, 0px) + 5rem));
+  }
+
+  .mobile-screen-container {
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+
+  .no-scrollbar::-webkit-scrollbar,
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar,
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+  -webkit-tap-highlight-color: transparent;
+}
+
+

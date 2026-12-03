@@ -1,0 +1,6 @@
+{
+  "name": "Digimon New World - Arena Digital",
+  "description": "Arena digital de rolar dados e gestão de mesa RPG Digimon com suporte a links diretos para imagens e fichas de tamers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
