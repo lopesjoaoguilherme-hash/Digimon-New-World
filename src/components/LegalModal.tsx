@@ -232,12 +232,21 @@ export const LegalModal: React.FC<LegalModalProps> = ({
 
                 <div className="flex flex-wrap items-center gap-3 pt-1 text-xs">
                   <a
-                    href="/privacy-policy.html"
+                    href="/privacidade"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 font-mono-tag font-bold text-[#00658d] hover:underline"
                   >
-                    <span>Abrir Política de Privacidade completa (HTML)</span>
+                    <span>Política de Privacidade (/privacidade)</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                  <a
+                    href="/excluir-conta"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-mono-tag font-bold text-[#93000a] hover:underline"
+                  >
+                    <span>Exclusão de Conta e Dados (/excluir-conta)</span>
                     <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>

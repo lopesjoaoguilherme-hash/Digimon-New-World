@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.webapp.digimonnewworld",
+      "sha256_cert_fingerprints": [
+        "C2:40:5F:04:AA:00:4E:87:ED:F1:F9:C4:12:9E:35:2C:66:86:87:84:A8:82:6E:AB:A3:B2:C1:28:CE:6C:03:79",
+        "FE:54:60:20:00:91:44:87:B7:6A:53:A4:BD:55:63:7F:63:37:98:09:43:A3:98:20:7C:6F:FC:6E:93:2D:D2:08",
+        "74:52:FA:C7:99:B6:E4:AB:6F:2E:E5:93:AE:AC:9B:94:38:FA:C9:24:06:33:72:0C:3B:99:34:C4:CA:C3:C5:B3"
+      ]
+    }
+  }
+]

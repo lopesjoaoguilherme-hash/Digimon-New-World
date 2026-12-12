@@ -147,7 +147,11 @@ export default function App() {
   // Modals state
   const [isImageModalOpen, setIsImageModalOpen] = useState(false);
   const [isSettingsModalOpen, setIsSettingsModalOpen] = useState(false);
-  const [isLegalModalOpen, setIsLegalModalOpen] = useState(false);
+  const [isLegalModalOpen, setIsLegalModalOpen] = useState<boolean>(() => {
+    if (typeof window === 'undefined') return false;
+    const p = window.location.pathname.replace(/\/+$/, '');
+    return p === '/privacidade' || p === '/excluir-conta';
+  });
   const [legalInitialTab, setLegalInitialTab] = useState<'privacidade' | 'legal' | 'termos'>('privacidade');
   const [isManualModalOpen, setIsManualModalOpen] = useState(false);
   const [editingTamer, setEditingTamer] = useState<Tamer | null>(null);
@@ -991,6 +995,12 @@ export default function App() {
             >
               Privacidade
             </button>
+            <a
+              href="/excluir-conta"
+              className="text-[#93000a] hover:underline font-bold"
+            >
+              Excluir Dados
+            </a>
             <button
               type="button"
               onClick={() => {

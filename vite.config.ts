@@ -22,6 +22,9 @@ export default defineConfig(() => {
           'pwa-maskable-512x512.png',
           'privacy-policy.html',
           'terms.html',
+          'privacidade/index.html',
+          'excluir-conta/index.html',
+          '.well-known/assetlinks.json',
         ],
         manifest: {
           id: '/',
@@ -61,7 +64,13 @@ export default defineConfig(() => {
         workbox: {
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           globPatterns: ['**/*.{js,css,html,ico,svg,woff,woff2}'],
-          navigateFallbackDenylist: [/^\/privacy-policy\.html$/, /^\/terms\.html$/],
+          navigateFallbackDenylist: [
+            /^\/privacy-policy\.html$/,
+            /^\/terms\.html$/,
+            /^\/privacidade(\/|$)/,
+            /^\/excluir-conta(\/|$)/,
+            /^\/\.well-known\//,
+          ],
           runtimeCaching: [
             {
               urlPattern: /\.(?:png|jpg|jpeg|webp)$/i,

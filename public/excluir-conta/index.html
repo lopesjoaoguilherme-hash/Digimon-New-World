@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exclusão de Conta e Dados — Digimon New World - Arena Digital</title>
+    <meta name="description" content="Instruções e ferramenta imediata para exclusão de conta e remoção de todos os dados locais do aplicativo Digimon New World - Arena Digital." />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #ded7c8;
+        color: #24201c;
+        line-height: 1.65;
+        padding: 24px 16px 48px;
+      }
+      .container {
+        max-width: 780px;
+        margin: 0 auto;
+        background: #fcfaf6;
+        border: 2px solid #5c554b;
+        border-radius: 14px;
+        padding: 28px 24px;
+        box-shadow: 0 6px 20px rgba(36, 32, 28, 0.12);
+      }
+      header {
+        border-bottom: 2px solid #ede7db;
+        padding-bottom: 16px;
+        margin-bottom: 22px;
+      }
+      .badge {
+        display: inline-block;
+        background: #ffdad6;
+        color: #93000a;
+        border: 1px solid #ba1a1a;
+        font-size: 0.76rem;
+        font-weight: 700;
+        padding: 3px 10px;
+        border-radius: 6px;
+        margin-bottom: 8px;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 1.55rem;
+      }
+      h2 {
+        margin-top: 24px;
+        margin-bottom: 8px;
+        font-size: 1.1rem;
+        color: #004c6b;
+      }
+      p, li {
+        font-size: 0.95rem;
+        color: #3a342e;
+      }
+      .box {
+        background: #f5edde;
+        border: 1px solid #cfc5b8;
+        border-radius: 10px;
+        padding: 16px;
+        margin: 18px 0;
+      }
+      .btn-danger {
+        display: inline-block;
+        background: #ba1a1a;
+        color: #ffffff;
+        border: 2px solid #5c221a;
+        border-radius: 8px;
+        padding: 10px 18px;
+        font-size: 0.92rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .btn-danger:hover {
+        background: #93000a;
+      }
+      .status {
+        display: none;
+        margin-top: 12px;
+        padding: 10px 14px;
+        border-radius: 8px;
+        background: #dcfce7;
+        border: 1px solid #86efac;
+        color: #14532d;
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+      a {
+        color: #00658d;
+        font-weight: 600;
+      }
+      footer {
+        margin-top: 30px;
+        padding-top: 16px;
+        border-top: 1px solid #ede7db;
+        font-size: 0.85rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: space-between;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <span class="badge">EXCLUSÃO DE CONTA E DADOS • GOOGLE PLAY DATA SAFETY</span>
+        <h1>Exclusão de Conta e Dados — Digimon New World - Arena Digital</h1>
+        <p style="margin: 0; font-size: 0.88rem; color: #5c554b;">
+          Desenvolvedor: João Guilherme Lopes • Contato: <a href="mailto:lopesjoaoguilherme@gmail.com">lopesjoaoguilherme@gmail.com</a>
+        </p>
+      </header>
+
+      <div class="box">
+        <strong>Sem contas em servidor:</strong>
+        O aplicativo <strong>Digimon New World - Arena Digital</strong> <strong>não cria contas de usuário</strong> e
+        <strong>não armazena dados pessoais em servidores externos</strong>. Todos os dados da mesa de RPG ficam salvos
+        exclusivamente no armazenamento local (<code>localStorage</code>) do seu dispositivo.
+      </div>
+
+      <h2>1. Excluir todos os dados locais agora (neste dispositivo)</h2>
+      <p>
+        Você pode remover permanentemente todas as fichas de Tamers, histórico de dados, logs de combate, preferências
+        de tema/áudio e links salvos neste navegador/dispositivo clicando no botão abaixo:
+      </p>
+      <button type="button" id="delete-local-data-btn" class="btn-danger">
+        Apagar Todos os Dados Locais Agora
+      </button>
+      <div id="delete-status" class="status" role="status">
+        Todos os dados locais salvos neste dispositivo foram apagados permanentemente.
+      </div>
+
+      <h2>2. Como excluir pelo aplicativo ou pelo sistema Android</h2>
+      <ol>
+        <li><strong>Pelo aplicativo:</strong> abra <em>Configurações &gt; Privacidade, Dados Locais e Aviso Legal &gt; Apagar Todos os Dados Locais</em>.</li>
+        <li><strong>Pelo Android:</strong> acesse <em>Configurações &gt; Aplicativos &gt; Digimon New World - Arena Digital &gt; Armazenamento &gt; Limpar dados</em> ou desinstale o aplicativo.</li>
+      </ol>
+
+      <h2>3. Tipos de dados excluídos e retenção</h2>
+      <ul>
+        <li><strong>Dados excluídos imediatamente:</strong> fichas de personagens, histórico de rolagens D6, registros de combate, configurações visuais/áudio e links personalizados.</li>
+        <li><strong>Dados retidos em servidor:</strong> nenhum (0 dias de retenção — o aplicativo não possui banco de dados remoto nem coleta de dados pessoais).</li>
+      </ul>
+
+      <h2>4. Solicitação por e-mail / Account &amp; Data Deletion (English Summary)</h2>
+      <p>
+        <strong>Digimon New World - Arena Digital</strong> does not create user accounts or store personal data on any
+        remote server. All RPG session data resides strictly on the user's local device and is permanently erased
+        immediately upon clicking the button above, using <em>Settings &gt; Privacy &amp; Legal &gt; Clear All Local Data</em>,
+        or uninstalling the app. For any data deletion inquiry, email
+        <a href="mailto:lopesjoaoguilherme@gmail.com?subject=Exclus%C3%A3o%20de%20Dados%20-%20Arena%20Digital">lopesjoaoguilherme@gmail.com</a>.
+      </p>
+
+      <footer>
+        <a href="/">← Voltar para a Arena Digital</a>
+        <a href="/privacidade">Política de Privacidade</a>
+        <a href="/terms.html">Termos de Uso</a>
+      </footer>
+    </main>
+
+    <script>
+      (function () {
+        var btn = document.getElementById('delete-local-data-btn');
+        var status = document.getElementById('delete-status');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          try {
+            var keys = [
+              'digimon_tamers',
+              'digimon_roll_history',
+              'digimon_combat_logs',
+              'digimon_arena_bg',
+              'digimon_logo_url',
+              'digimon_spotify_url',
+              'digimon_dark_mode',
+              'digimon_auto_roll_turn',
+              'digimon_timer_duration',
+              'digimon_exploding_dice',
+              'digimon_boss_open',
+              'digimon_current_boss'
+            ];
+            for (var i = 0; i < keys.length; i++) {
+              localStorage.removeItem(keys[i]);
+            }
+            if ('caches' in window) {
+              caches.keys().then(function (names) {
+                for (var j = 0; j < names.length; j++) {
+                  caches.delete(names[j]);
+                }
+              });
+            }
+            if (status) {
+              status.style.display = 'block';
+            }
+          } catch (e) {
+            if (status) {
+              status.textContent = 'Os dados locais foram limpos.';
+              status.style.display = 'block';
+            }
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
